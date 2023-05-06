@@ -5,8 +5,6 @@ The response body is built on [RFC 7807](https://www.rfc-editor.org/rfc/rfc7807)
 # API Errors 
 Moving forward we will touch on each individual API error and offer additional details on it.
 
-TODO remove
-
 ## up-0000
 TODO
 
